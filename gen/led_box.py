@@ -23,7 +23,8 @@ W = PCB_W + 2 * (CLR + WALL)
 POST = FLOOR + BELOW       # top of the corner posts = underside of the board
 H = POST + PCB_T           # rim flush with the top of the board
 OX, OY = WALL + CLR, WALL + CLR  # board corner in box coordinates
-BLOCK = 4.3                # corner posts reach 4.3 mm in from the board edges: the holder starts just past the screw holes
+BLOCK = 6.5                # corner posts reach 6.5 mm in from the board edges: 2.45 mm of plastic on the inner sides of each screw hole
+                           # (was 4.3 mm, which left 0.25 mm and the posts split when screwed; Edy, 2026-11-26)
 HOLE_R = 1.3               # 2.6 mm pilot hole: an M3 screw cuts its own thread in PLA/PETG
 HOLE_DEPTH = 12.0
 HOLES = [(OX + 2.75, OY + 2.75), (OX + PCB_L - 2.75, OY + 2.75),

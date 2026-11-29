@@ -5,9 +5,15 @@ microcontroller and a 74HC595 shift register. It shows a beating heart,
 animations and scrolling text, and runs from three AA or AAA cells. Five buttons
 choose the mode, the speed and the brightness, and switch it on and off.
 
+| In its 3D-printed box | Showing the heart |
+|---|---|
+| ![The board screwed into its black 3D-printed box](photos/box_off.jpg) | ![The board in its box showing a red heart](photos/box_heart.jpg) |
+
 | The finished board | Worn under a shirt |
 |---|---|
 | ![The finished board showing the heart, with the ST-Link programmer plugged into the laptop](photos/board_lit.jpg) | ![The heart glowing through a shirt](photos/heart_through_shirt.jpg) |
+
+Video of it running: [photos/led_heart_demo.mp4](photos/led_heart_demo.mp4)
 
 ![The board, rendered in KiCad](preview/angle.png)
 
@@ -26,7 +32,8 @@ no 3D model of the buttons, so the renders use a look-alike of about the same si
 - **Firmware:** a beating heart with speed, brightness, sleep and auto-off
   (`firmware/heart`), and a bring-up test (`firmware/test`). The test and the
   display, button and sleep code have run on the board.
-- **Box:** a 3D-printable box for the board and a 3 x AA holder (`enclosure/`).
+- **Box:** a 3D-printable box for the board and a 3 x AA holder (`enclosure/`),
+  printed and in use.
 
 ## Build your own
 
@@ -120,8 +127,8 @@ The full notes (decisions, circuit, checks, bring-up steps, firmware notes) are 
 | `fabrication/` | JLCPCB order files: Gerber zip, BOM, placement file, order settings |
 | `gen/` | scripts for the schematic, the board, the order files and the renders |
 | `preview/` | 3D renders |
-| `photos/` | photos of the finished board |
-| `enclosure/` | 3D-printable box (STL, 89.6 x 54.6 x 25.1 mm): the board sits in a pocket flush with the rim, screwed onto four slim corner posts with M3 x 8 to 10 mm screws; the 3 x AA holder glued to its back rests on the floor; made by `gen/led_box.py` |
+| `photos/` | photos and a short video of the finished board and box |
+| `enclosure/` | 3D-printable box (STL, 89.6 x 54.6 x 25.1 mm): the board sits in a pocket flush with the rim, screwed onto four corner posts (6.5 mm in from the board edges) with M3 x 8 to 10 mm screws; the 3 x AA holder glued to its back rests on the floor; made by `gen/led_box.py` |
 | `firmware/` | `heart/` beating heart, `test/` bring-up test (both C for SDCC), `flash.bat` for stm8flash |
 | `docs/design-notes.md` | design notes |
 
